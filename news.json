@@ -1,13 +1,21 @@
 {
   "news": [
     {
+      "title": "Announcement",
+      "content": "New Updates Comming Soon!!!",
+      "imageUrl": "https://github.com/TAPUSHEK/blockstrikerojok2/blob/main/NewUpdatesCommingSoon.png?raw=true",
+      "date": "14.12.2026"
+    },
+    {
+      "title": "New Map!",
+      "content": "'Jopa 229' Map by Rojak added",
+      "imageUrl": "https://github.com/TAPUSHEK/blockstrikerojok2/blob/main/Jopa229.jpg?raw=true",
+      "date": "14.12.2026"
+    },
+    {
       "title": "Тест нового JSON!!!",
       "content": "Старый JSON спиздили, теперь я новую сделал ( ͡° ͜ʖ ͡° )",
-      "imageUrl": [
-        "https://github.com/TAPUSHEK/blockstrikerojok2/blob/main/ladno.jpg?raw=true",
-        "https://github.com/TAPUSHEK/blockstrikerojok2/blob/main/ladno.jpg?raw=true",
-        "https://github.com/TAPUSHEK/blockstrikerojok2/blob/main/ladno.jpg?raw=true"
-      ],
+      "imageUrl": "https://github.com/TAPUSHEK/blockstrikerojok2/blob/main/ladno.jpg?raw=true",
       "date": "14.12.2026"
     },
     {
