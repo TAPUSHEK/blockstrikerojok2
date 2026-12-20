@@ -1,6 +1,12 @@
 {
   "news": [
     {
+      "title": "Beta 2.1!",
+      "content": "Исправление мелких ошибок ( ͡° ͜ʖ ͡° )",
+      "imageUrl": "https://github.com/TAPUSHEK/blockstrikerojok2/blob/main/ladno.jpg?raw=true",
+      "date": "20.12.2026"
+    },
+    {
       "title": "Beta 2!",
       "content": "Второй Beta билд игры! Добавлена карта berezrosha! Исправлено: режим наблюдателя, исправлен слой ignore fire, исправлен наклон головы в зависимости от наклона камеры игрока, исправлен разброс оружий, исправления карты Fork и т.д. Мелкие дополнения: Теперь спавны на Голодных Играх рандомны. Добавлена кнопка V-sync. Вход в игру стал быстрее. Изменения на Fork. Хороших выходных :)   ",
       "imageUrl": "https://github.com/TAPUSHEK/blockstrikerojok2/blob/main/beta2.png?raw=true",
